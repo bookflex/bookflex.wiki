@@ -18,7 +18,7 @@
 - Server : EC2 
 - DB : MySQL 
 - BackEnd : Node.js 
-- FrontEnd : react, materialUI 
+- FrontEnd : React, materialUI 
 
 ---
 
