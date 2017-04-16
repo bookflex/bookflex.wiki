@@ -1,4 +1,4 @@
-### Welcome to the bookflex wiki!
+# ### Welcome to the bookflex wiki!
 
 ## bookflex-client port is 3000
 
