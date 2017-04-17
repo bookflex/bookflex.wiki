@@ -1,9 +1,87 @@
 
 # 프로젝트명 : BookFlex(북플렉스)
+---
+
+## 1. 목표 : react를 깊이 있게 배우자. 
+### 협력 : 1주차는 학습기간
+### 피드백 : 매일 데일리미팅, 코드 머지 
+### 즐거움 : 매주 화요일 근무장소 자율
 
 ---
 
-## 1. 팀규칙 
+## 2. 프로젝트 진행방식 (21일 재결정)
+- ​
+
+---
+
+## 3. 시스템 아키텍쳐 
+Front-end
+- Component Library
+   - React
+   - React-Router
+   - React-Redux
+- Architecture : Redux
+- Build Tool : Webpack
+- CSS Framework : Bootstrap
+- CSS PreProcessor : SASS 
+- Python : 웹크롤러
+
+Back-end
+- Host Environment : Node.js
+   - Async/Await
+- Backend Framework : Express
+   - HTTP, REST API
+- Database : MySQL
+   - Query, Database Modeling
+
+Common
+- Version Control System : Git
+- Branch Strategy : Git flow
+- Git Hosting Service : Github 
+
+---
+
+## 4. 설계
+### 메인 Page
+- 베스트셀러책컴포넌트
+  - 별점
+  - 보고싶어요
+  - 관심없어요 
+  - (호버시) 별점,좋아요,관심없어요 나타내기  
+  - 베스트셀러 리스트(left랭킹) 
+- 책 선택시 모달 
+  - 사진, 제목, 별점, 설명 
+- 포스트 컴포넌트 (좌우5개씩)
+  - 사진, 제목, 설명
+- 장르 컴포넌트
+  - 장르 선택시 "추천영화"이동으로 해당 장르 이동 
+
+### 추천책 Page
+
+---
+
+## 5. Backlog 종류 (작성일 2017.4.17) 
+0. 백로그 작성 및 미팅
+1. Booklist Component
+2. Book Component
+3. Rating Component
+4. Want Component 
+5. Postgroup Component
+6. Genrelist Component
+7. Genre Component
+8. Modal Component 
+9. Tablist Component 
+10. Tab Component  
+11. DB modeling 
+12. REST API
+13. 크롤러
+14. 코사인유도 알고리즘 
+15. 아마존 EC2 
+16. UI 플로우 작성 
+
+---
+
+## 6. 팀규칙 
 ### 출퇴근 
 - 업무장소는 자율
 - 퇴근은 저녁 6시, 이후시간 사용 자율
@@ -14,15 +92,7 @@
 
 ---
 
-## 2. 시스템 아키텍쳐 
-- Server : EC2 
-- DB : MySQL 
-- BackEnd : Node.js 
-- FrontEnd : React(+Redux), MaterialUI 
-
----
-
-## 3. 코드컨벤션
+## 7. 코드컨벤션
 ### 백로그 
 - GITHUB project에 입력 
 - 백로그 단위는 react 컴포넌트 단위로 작성 
@@ -32,3 +102,19 @@
  - develop 브랜치에서 브랜치를 만든다. 
  - 이름은 "feature/(기능명)" 으로 만든다.
 
+### GITHUB 홈페이지 항목별 사용법
+1. 이슈 : 구현해야 하는 항목을 마크다운 체크박스로 작성
+2. 마일즈스톤 : 기간을 기준으로 작성 (예. 1week sprint) 
+3. 프로젝트 보드 : [타프로젝트 참고](https://github.com/NamNUNU/SNS_Project/projects/2)  
+   - TODO
+   - DOING
+   - DONE
+   - MERGE & CHANGE
+   - 팀 활동 개선사항
+   - 관련자료 
+   - 토의해야 할 부분 
+4. 위키 : 회의록 작성, 팀 규칙 작성
+5. 대문(README.MD) : 프로젝트에 대한 설명 입력. 팀규칙은 위키를 링크 
+6. 머지 : 그날 저녁 퇴근전에 머지를 진행
+7. PullRequest : (재합의 필요) 
+8. 데일리미팅 : 아침에 전원 출석을 하였는 시간에 진행 . 
