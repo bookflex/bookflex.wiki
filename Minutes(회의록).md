@@ -2,6 +2,25 @@
 # 프로젝트명 : BookFlex(북플렉스)
 
 ---
+# 2017. 4. 20(목) 활동로그
+### 활동내용 
+1. 스크럼 활동 
+   - 겸 : redux 학습중. 내일까지 redux TAB UI 만들예정
+   - 지환 : codecademy react 교육내용 학습중. 내일 까지 codecademy 완료 예상.
+   - 우시쿠시 : DB ERD 작성, redux로 TAB UI 다른 방식으로 만들 예정. 
+   - JOY : bookflex 컴포넌트 설계.
+2. [UI 및 컴포넌트 명세서 작성](https://docs.google.com/presentation/d/1j4sN9dAusreCRJ1F0t7gTACWdmBOcb66bPS8yjGHUXc/edit?usp=sharing)
+3. 금주 활동 회고 및 다음주 계획 정리 
+- 수정사항 : 기존의 풀스택 구현 목표를 생각하지 않고서, 작은 단위부터 구현하는 것을 목표로 잡고서 진행하는 것으로 수정.
+- 신규목표 : react-redux를 통하여 front-end 부분 완성하기
+- 다음주 목표 : recomandation page 만들기
+- 금주학습 결과 공유 : 다음주 월요일 오전(10:00 ~ 13:00) 실시 
+- 추가실시사항 : 
+   + 우시쿠시 :  github 마일즈스톤 작성 
+   + 겸 : UI명세서를 기반으로 백로그 작성
+   + JOY : recomandation page에 사용할 dummy json 파일 준비 
+
+---
 # 2017. 4. 19(수) 활동로그
 ### 활동내용 
 1. 스크럼 활동 
