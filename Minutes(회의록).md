@@ -2,6 +2,22 @@
 # 프로젝트명 : BookFlex(북플렉스)
 
 ---
+# 2017. 4. 24(월) 활동로그
+## 1. 금일 결정사항
+- 프로젝트 진행방향 수정 
+   + 스터디 기간 종료, UI설계에 있는 컴포넌트 별로 담당자 배정.
+   + 담당부분 : JOY(Book, BookList), jeewhan(JangreList, Jangre), 우시쿠시(PostList, Post, Crawling), 겸(Ranking, Rank, PostList, Post, Crawling)
+   + 담당부분 진행중 구조 및 설계 변경, 추가가 필요한 부분은 정리를 하여서 전체 공유.
+   + 담당부분 백로그 작성 및 github project 등록
+
+## 2. 저녁 스크럼
+- 우시쿠시 : Post부분 react 코딩 시작 / 내일 redux 전환 시작 예정 
+- 겸 : Ranking 설계완료 / 내일 Ranking부분 react 작성, 데이터는 json으로 우선 사용
+- jeewhan : Jangre부분 설계 / CSS 코딩 걱정 및 데이터를 10개씩 가져오는 방법 고민. webpack, ssas 사용에 관심 
+- JOY : react-router조사 / 내일 Book, Booklist 작성 예정.
+
+
+---
 # 2017. 4. 21(금) 활동로그
 ## 1. 크롱리뷰
 ### 1-1. 크롱이 팀활동에 대한 리뷰
