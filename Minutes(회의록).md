@@ -6,7 +6,7 @@
 ## 1. 금일 결정사항
 - 프로젝트 진행방향 수정 
    + 스터디 기간 종료, UI설계에 있는 컴포넌트 별로 담당자 배정.
-   + 담당부분 : JOY(Book, BookList), jeewhan(JangreList, Jangre), 우시쿠시(PostList, Post, Crawling), 겸(Ranking, Rank, PostList, Post, Crawling)
+   + 담당부분 : JOY(Book, BookList), jeewhan(GenreList, Genre), 우시쿠시(PostList, Post, Crawling), 겸(Ranking, Rank, PostList, Post, Crawling)
    + 담당부분 진행중 구조 및 설계 변경, 추가가 필요한 부분은 정리를 하여서 전체 공유.
    + 담당부분 백로그 작성 및 github project 등록
 
