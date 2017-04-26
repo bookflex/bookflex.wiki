@@ -101,6 +101,12 @@ Common
 ---
 
 ## 7. 코드컨벤션
+### git
+- commit규칙 
+   + 기능단위 부분은 "feat"을 붙인다. (예: feat: main page component update)
+   + 나머지 부분은 "chore"을 붙인다. (예: chore: indent arrange)
+   + merge 부분은 Pull Request의 문구를 그대로 사용한다.
+
 ### React
 - component 파일명 및 함수명은 영어 대문자로 시작한다.
 
