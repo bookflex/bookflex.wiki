@@ -126,6 +126,9 @@ Common
 ### 마일즈스톤
 - 자신이 해당 스프린트에 일할 분량을 스스로 정해서 등록한다.
 
+### 이슈
+- [백로그 대분류] 해야하는일 (영어로 작성)
+
 ### git
 - commit규칙 
    + 기능단위 부분은 "feat"을 붙인다. (예: feat: main page component update)
