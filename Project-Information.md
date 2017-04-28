@@ -128,6 +128,9 @@ Common
 
 ### 이슈
 - [백로그 대분류] 해야하는일 (영어로 작성)
+예) [SearchBar] whenever searching books, insert book data checked for duplication or not in db ㅇ
+- 안에 입력양식은 구현내용, 예상소요시간을 입력한다.
+
 
 ### git
 - commit규칙 
