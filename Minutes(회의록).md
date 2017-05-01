@@ -8,7 +8,7 @@
 - 금일 진행할 내용 공유
    + 우시쿠시 : 크롤링 데몬화 
    + 겸 : rank 컴포넌트 
-   + JOY : DB ERD 작성 + hover 이벤트 작업
+   + JOY : DB ERD 작성
 - 주말진행사항 
    + 우시쿠시 : 크롤링을 client안에 넣는 작업 진행 
    + 겸 : 주말동안 쉬었음
@@ -24,7 +24,7 @@
 ## 2. 저녁 스크럼
 - 우시쿠시 : 
 - 겸 : rank 부분 프로토타입 개발 완료, 크롤링 지원 / 크롤링 지원
-- JOY : 
+- JOY : bookflex db table 생성, ERD작성, server에 db연결, query 작성
 - jeewhan : 
 ---
 
