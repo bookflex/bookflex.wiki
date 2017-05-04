@@ -25,7 +25,7 @@
 ## 1. 스크럼
 - 우시쿠시 : cheerio 사용 방법 정리 
 - 겸 : 크롤링 조사 (현재 우시쿠시 지원 불필요) / 크롤링, 작업 지원필요 부분 확인
-- JOY : 다른 공부를 했습니다(개발진행사항 없음)
+- JOY : 다른 공부를 했습니다
 - jeewhan : 
 
 ---
@@ -35,7 +35,7 @@
 - 금일 진행할 내용 공유
    + 우시쿠시 : 크롤링 데몬화 
    + 겸 : rank 컴포넌트 
-   + JOY : DB ERD 작성
+   + JOY : bookflex db table 생성, query 작성. node-mysql connect
 - 주말진행사항 
    + 우시쿠시 : 크롤링을 client안에 넣는 작업 진행 
    + 겸 : 주말동안 쉬었음
@@ -51,7 +51,7 @@
 ## 2. 저녁 스크럼
 - 우시쿠시 : 
 - 겸 : rank 부분 프로토타입 개발 완료, 크롤링 지원 / 크롤링 지원
-- JOY : bookflex db table 생성, ERD작성, server에 db연결, query 작성
+- JOY : ERD작성, server에 db연결
 - jeewhan : 
 ---
 
@@ -99,7 +99,7 @@
 ## 1. 금일 결정사항
 - 프로젝트 진행방향 수정 
    + 스터디 기간 종료, UI설계에 있는 컴포넌트 별로 담당자 배정.
-   + 담당부분 : JOY(Book, BookList), jeewhan(GenreList, Genre), 우시쿠시(PostList, Post, Crawling), 겸(Ranking, Rank, PostList, Post, Crawling)
+   + 담당부분 : JOY(Book, BookList, Modal, BestSellerList), jeewhan(GenreList, Genre), 우시쿠시(PostList, Post, Crawling), 겸(Ranking, Rank, PostList, Post, Crawling)
    + 담당부분 진행중 구조 및 설계 변경, 추가가 필요한 부분은 정리를 하여서 전체 공유.
    + 담당부분 백로그 작성 및 github project 등록
 
@@ -107,7 +107,7 @@
 - 우시쿠시 : Post부분 react 코딩 시작 / 내일 redux 전환 시작 예정 
 - 겸 : Ranking 설계완료 / 내일 Ranking부분 react 작성, 데이터는 json으로 우선 사용
 - jeewhan : Jangre부분 설계 / CSS 코딩 걱정 및 데이터를 10개씩 가져오는 방법 고민. webpack, ssas 사용에 관심 
-- JOY : react-router조사 / 내일 Book, Booklist 작성 예정.
+- JOY : react-router, react-chunk, react-router-dom 조사 / Book, Booklist 코드 설계.
 
 
 ---
@@ -140,7 +140,7 @@
    - 겸 : redux 학습중. 내일까지 redux TAB UI 만들예정
    - 지환 : codecademy react 교육내용 학습중. 내일 까지 codecademy 완료 예상.
    - 우시쿠시 : DB ERD 작성, redux로 TAB UI 다른 방식으로 만들 예정. 
-   - JOY : bookflex 컴포넌트 설계.
+   - JOY : bookflex 컴포넌트 설계 및 bookflex-client 및 bookflex-server 초기 뼈대 작업 , 디렉토리 구조화 작업
 
 2. [UI 및 컴포넌트 명세서 작성](https://docs.google.com/presentation/d/1j4sN9dAusreCRJ1F0t7gTACWdmBOcb66bPS8yjGHUXc/edit?usp=sharing)
 3. 금주 활동 회고 및 다음주 계획 정리 
