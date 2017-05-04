@@ -6,7 +6,9 @@
 ## 1. 스크럼
 - 우시쿠시 : 
 - 겸 : 
-- JOY : 
+- JOY : 1. 검색 할때마다 DB에 해당 책 정도저장
+        2. 책 isbn정보에 index걸어 매번 insert할때마다 한번 저장된 책인지 아닌지 판단하여 이미 있는 책은 DB에 insert하지 않음.
+        3. bestsellerList component에서 베스트셀러들 rendering
 - jeewhan : 
 ---
 
