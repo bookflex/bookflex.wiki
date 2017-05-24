@@ -52,3 +52,4 @@
 2. [https://www.slideshare.net/awskorea/aws-code-services-special-amazon-dev-ops-codedeploy-codepipeline-voiceops-chatops](https://www.slideshare.net/awskorea/aws-code-services-special-amazon-dev-ops-codedeploy-codepipeline-voiceops-chatops)
 3. [https://www.sitepoint.com/deploying-from-github-to-a-server/](https://www.sitepoint.com/deploying-from-github-to-a-server/)
 4. [https://aws.amazon.com/ko/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/](https://aws.amazon.com/ko/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/) 
+5. [http://fronteer.kr/bbs/view/122](http://fronteer.kr/bbs/view/122)
